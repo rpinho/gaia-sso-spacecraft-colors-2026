@@ -1,0 +1,218 @@
+{
+  "seed": 20261213,
+  "thresholds": {
+    "min_delta_chi2_full": 30.0,
+    "max_chi2_nu_sc_full": 5.0,
+    "min_z_pca_14": 2.5,
+    "min_iforest_14": 0.52,
+    "white_paint_min_delta_chi2": 35.0,
+    "white_paint_max_r374": 0.35,
+    "min_transits": 5,
+    "min_valid_full": 12,
+    "min_valid_core": 10,
+    "min_median_core_snr": 15.0,
+    "max_single_band_frac": 0.72,
+    "min_core_delta_chi2": 15.0,
+    "min_core_frac": 0.35,
+    "min_tilted_delta_chi2": 15.0
+  },
+  "injections": {
+    "n_total": 2400,
+    "overall_recovery": 0.6091666666666666,
+    "distinct_materials_recovery": 0.8122222222222222,
+    "per_template": {
+      "Au_MLI_Foil": {
+        "family": "mli_kapton",
+        "n": 200,
+        "pass_a": 1.0,
+        "pass_b": 0.91,
+        "pass_c": 1.0,
+        "pass_joint": 0.91,
+        "median_delta_chi2": 226.31226748767403,
+        "median_z_pca14": 4.091494136564622,
+        "median_if14": 0.5632520589421043
+      },
+      "BRDF_Aluminized_MLI": {
+        "family": "mli_kapton",
+        "n": 200,
+        "pass_a": 1.0,
+        "pass_b": 1.0,
+        "pass_c": 1.0,
+        "pass_joint": 1.0,
+        "median_delta_chi2": 621.4996719543242,
+        "median_z_pca14": 2.9205555009659685,
+        "median_if14": 0.6707772374525494
+      },
+      "BRDF_SolarCell_Bare": {
+        "family": "solar_cell",
+        "n": 200,
+        "pass_a": 1.0,
+        "pass_b": 1.0,
+        "pass_c": 0.99,
+        "pass_joint": 0.99,
+        "median_delta_chi2": 1611.1823929936218,
+        "median_z_pca14": 6.900776077756403,
+        "median_if14": 0.7031790760731547
+      },
+      "BRDF_SolarCell_Cover": {
+        "family": "solar_cell",
+        "n": 200,
+        "pass_a": 1.0,
+        "pass_b": 1.0,
+        "pass_c": 0.995,
+        "pass_joint": 0.995,
+        "median_delta_chi2": 369.3813610186726,
+        "median_z_pca14": 4.109295755774527,
+        "median_if14": 0.6600391693598096
+      },
+      "BRDF_SolarCell_NewCover": {
+        "family": "solar_cell",
+        "n": 200,
+        "pass_a": 1.0,
+        "pass_b": 1.0,
+        "pass_c": 1.0,
+        "pass_joint": 1.0,
+        "median_delta_chi2": 942.516921982944,
+        "median_z_pca14": 6.577477471889157,
+        "median_if14": 0.7002604065804664
+      },
+      "BRDF_Spacecraft_Aluminum": {
+        "family": "metal",
+        "n": 200,
+        "pass_a": 0.585,
+        "pass_b": 0.11,
+        "pass_c": 0.66,
+        "pass_joint": 0.075,
+        "median_delta_chi2": 34.59636411957308,
+        "median_z_pca14": 2.284306640691651,
+        "median_if14": 0.5136336700534387
+      },
+      "SS_Austenitic_Centaur": {
+        "family": "metal",
+        "n": 200,
+        "pass_a": 0.0,
+        "pass_b": 0.005,
+        "pass_c": 0.0,
+        "pass_joint": 0.0,
+        "median_delta_chi2": -0.5537392816167994,
+        "median_z_pca14": 1.0619192651762186,
+        "median_if14": 0.3958502133921626
+      },
+      "Ti_Johnson": {
+        "family": "metal",
+        "n": 200,
+        "pass_a": 0.0,
+        "pass_b": 0.005,
+        "pass_c": 0.0,
+        "pass_joint": 0.0,
+        "median_delta_chi2": 2.335329586012449,
+        "median_z_pca14": 0.9699940272097548,
+        "median_if14": 0.38590166752097255
+      },
+      "USGS_Aluminum_Brushed": {
+        "family": "metal",
+        "n": 200,
+        "pass_a": 0.035,
+        "pass_b": 0.0,
+        "pass_c": 0.035,
+        "pass_joint": 0.0,
+        "median_delta_chi2": 10.72579935561589,
+        "median_z_pca14": 1.3836818696174777,
+        "median_if14": 0.42817691019843007
+      },
+      "USGS_TiO2_WhitePaint": {
+        "family": "white_paint",
+        "n": 200,
+        "pass_a": 0.905,
+        "pass_b": 1.0,
+        "pass_c": 0.825,
+        "pass_joint": 0.81,
+        "median_delta_chi2": 90.22292184195248,
+        "median_z_pca14": 1.029677674868561,
+        "median_if14": 0.3964069548815039
+      },
+      "USGS_ZnO_WhitePaint": {
+        "family": "white_paint",
+        "n": 200,
+        "pass_a": 0.885,
+        "pass_b": 1.0,
+        "pass_c": 0.67,
+        "pass_joint": 0.64,
+        "median_delta_chi2": 88.47802060683989,
+        "median_z_pca14": 1.150695164646997,
+        "median_if14": 0.41434998979068616
+      },
+      "VDA_Kapton_25um": {
+        "family": "mli_kapton",
+        "n": 200,
+        "pass_a": 1.0,
+        "pass_b": 0.915,
+        "pass_c": 0.975,
+        "pass_joint": 0.89,
+        "median_delta_chi2": 780.491750887064,
+        "median_z_pca14": 6.761010481121378,
+        "median_if14": 0.5542882878799777
+      }
+    }
+  },
+  "known_artificial_benchmarks": {
+    "J002E3_Apollo12_SIVB": {
+      "expected_detectable_optical": true,
+      "n": 300,
+      "pass_a": 0.7933333333333333,
+      "pass_b": 0.9966666666666667,
+      "pass_c": 0.88,
+      "pass_joint": 0.75,
+      "median_delta_chi2": 57.604641445292145,
+      "median_delta_chi2_core": 0.49071280013049545,
+      "median_z_pca14": 1.0965070285990537,
+      "median_if14": 0.4036527423012959
+    },
+    "2020_SO_CentaurD": {
+      "expected_detectable_optical": false,
+      "n": 300,
+      "pass_a": 0.0,
+      "pass_b": 0.0,
+      "pass_c": 0.0,
+      "pass_joint": 0.0,
+      "median_delta_chi2": -30.70207223595071,
+      "median_delta_chi2_core": -17.52003893944675,
+      "median_z_pca14": 1.3412815269740612,
+      "median_if14": 0.406757707669883
+    },
+    "Centaur_Probe_Composite": {
+      "expected_detectable_optical": true,
+      "n": 300,
+      "pass_a": 0.9133333333333333,
+      "pass_b": 0.9566666666666667,
+      "pass_c": 0.9,
+      "pass_joint": 0.8666666666666667,
+      "median_delta_chi2": 84.35908933900373,
+      "median_delta_chi2_core": 57.107732645203214,
+      "median_z_pca14": 3.371738637814117,
+      "median_if14": 0.565656522091603
+    }
+  },
+  "natural_nulls": {
+    "n_total": 2400,
+    "fpr_model_a": 0.0,
+    "fpr_model_b": 0.04708333333333333,
+    "fpr_joint": 0.0,
+    "n_fp_joint": 0,
+    "extreme_AVD_fpr": 0.0,
+    "blue_BC_fpr": 0.0
+  },
+  "scrambled_nulls": {
+    "n_total": 2400,
+    "fpr_model_a": 0.0004166666666666667,
+    "fpr_model_b": 0.6816666666666666,
+    "fpr_joint": 0.0,
+    "n_fp_joint": 0
+  },
+  "artifact_stress_nulls": {
+    "n_total": 1000,
+    "fpr_model_a": 0.012,
+    "fpr_joint": 0.002,
+    "n_fp_joint": 2
+  }
+}

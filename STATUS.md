@@ -1,0 +1,29 @@
+# STATUS.md — Blind Gaia DR3 SSO Spacecraft-Material Search
+
+- **2026-12-13T17:46Z:** Initialized clean-room lane `alien_sso_spacecraft_colors`.
+- **2026-12-13T17:54Z:** Downloaded public NASA PDS Bus-DeMeo (2009) 24-class templates, USGS Spectral Library v7 (`splib07a`), Gonçalves+2026 Space Materials BRDF Database, and CC0 `refractiveindex.info` optical constants; built frozen 16-band templates (`data/templates/busdemeo_templates.json`, `data/templates/spacecraft_templates.json`).
+- **2026-12-13T18:00Z:** Completed pre-unblinding control swarm (`results/pre_unblind_controls.json`) and pytest regression suite (`tests/test_pipeline.py`, 7/7 passed):
+  - 2,400 synthetic spacecraft injections: 81.22% distinct-material recovery (Kapton 89.0%, Au MLI 91.0%, Al-MLI 100%, Solar Cells 99.0–100%, TiO2 White Paint 81.0%, ZnO White Paint 64.0%).
+  - 900 known artificial benchmarks: J002E3 75.0%, Centaur composite 86.7%, 2020 SO 0.0% (confirmed bare-steel X-type optical degeneracy).
+  - 2,400 natural Bus-DeMeo nulls: **0.0000 FPR** (0/2,400).
+  - 2,400 wavelength-scrambled nulls: **0.0000 FPR** (0/2,400).
+  - 1,000 artifact-stress nulls: **0.0020 FPR** (2/1,000).
+- **2026-12-13T18:01Z:** Committed `FREEZE.md`, `ASSUMPTIONS.md`, and frozen 3-model pipeline to git (`4f41a27`) BEFORE downloading or unblinding Gaia DR3.
+- **2026-12-13T18:06Z:** Unblinded all **60,518** Gaia DR3 `sso_reflectance_spectrum` objects (`results/gaia_dr3_unblinded.json`, SHA256 `6dd3ac87100b3dda`, 43.2s on M4):
+  - Quality-eligible base: **53,344** / 60,518
+  - Pass Model A alone: **85**
+  - Pass Model B alone: **11,429** (`11,114` optical OOD passes + `315` `is_wp` bypasses per `src/pipeline.py:110`)
+  - Pass Model A + B (pre-veto): **3** (`(16645) Aldalara`, `(57108) 2001 OS74`, `(10369) Sinden`)
+  - Pass Joint (Model A + B + C): **2** (`(16645) Aldalara`, `(57108) 2001 OS74`, both matched to `BRDF_Spacecraft_Aluminum`)
+  - Empirical scrambled real Gaia DR3 null (N=60,518): **13** joint survivors (`FPR = 2.15e-4`) — real yield (2) is below chance expectation.
+  - Kapton/MLI, Solar-Cell, White Thermal Paint, and Composite yields: **0 / 53,344**.
+  - **Real-catalog-weighted 95% CL upper limits** (`results/real_catalog_completeness.json`, `N_draws = 2,500` real quality-eligible Gaia DR3 error/flag/transit vectors per template; real median core SNR `p50 = 25.88`, `37.8% < 22`; `N_uv = 12,322 / 53,344 = 23.1%` with both 374 & 418 nm unflagged; conservatively rounded upward):
+    - **Kapton / MLI:** `Au_MLI_Foil` **`< 6.6e-5`** (`TPR_real = 0.8564`), `VDA_Kapton_25um` **`< 6.8e-5`** (`TPR_real = 0.8280`), `BRDF_Aluminized_MLI` **`< 9.3e-5`** (`TPR_real = 0.6088`).
+    - **Solar Cells:** `BRDF_SolarCell_Cover` **`< 7.9e-5`** (`TPR_real = 0.7180`), `BRDF_SolarCell_NewCover` **`< 9.1e-5`** (`TPR_real = 0.6196`), `BRDF_SolarCell_Bare` **`< 1.1e-4`** (`TPR_real = 0.5368`).
+    - **White Thermal Paint:** `USGS_TiO2_WhitePaint` **`< 4.3e-4`** (`TPR_real = 0.1312` over all 53,344; `N_uv = 12,322` UV-eligible), `USGS_ZnO_WhitePaint` **`< 4.8e-4`** (`TPR_real = 0.1180`).
+    - **Benchmarks:** `Centaur_Probe_Composite` **`< 1.6e-4`** (`TPR_real = 0.3656`), `J002E3_Apollo12_SIVB` **`< 5.6e-4`** (`TPR_real = 0.1004`), `2020_SO_CentaurD` unconstrained (`TPR_real = 0.0000`).
+  - JPL SBDB physical vetting refutes both raw aluminum survivors as km-scale hydrated `Ch/Cgh` main-belt asteroids with Gaia RP 1034 nm red-edge upturns (`(57108) 2001 OS74`: $D = 22.31\,\text{km}$, NEOWISE albedo $p_V = 0.034$, `R_1034 = 1.715`; `(16645) Aldalara`: $H = 14.71$, $a = 2.32\,\text{AU}$, `R_1034 = 1.420`).
+  - **Final verified technosignature yield: 0 / 60,518.**
+- **2026-12-13T18:08Z:** Wrote `GRIEF.md`; committed results (`bb79509`).
+- **2026-12-13T18:09Z:** Clean fresh-clone rerun verified on clean host: 8/8 pytest passed (8.68s), full 60,518-object Gaia DR3 unblinding completed in 36.3s with `FRESH_CLONE_EXACT_MATCH: True` (bit-identical counts, vetoes, scrambled real nulls, and survivors).
+- **2026-12-13T18:19Z:** Addressed R1 CLEAN_ROOM `MINOR REVISION` (`REFEREE_R1.md`): added `src/real_catalog_completeness.py`, generated `results/real_catalog_completeness.json` (`N_draws = 2,500` real Gaia DR3 quality-eligible vectors), updated `STATUS.md` and `GRIEF.md` with conservatively-rounded-upward real-catalog 95% CL upper limits and minor doc disclosures (`Composite_WhitePaint_Al` 75/25 weighting, `is_wp` bypass `315 / 11,429`, Model B curvature features, VDA-Kapton single-bounce / BRDF 374 nm extrapolation), and added permanent regression test `test_regression_real_catalog_upper_limits_and_upward_rounding`.

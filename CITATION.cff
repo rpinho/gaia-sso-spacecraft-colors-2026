@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "Blind Search for Spacecraft-Material Reflectance Signatures in 60,518 Gaia DR3 Solar System Objects"
+message: "If you use this code, templates, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/gaia-sso-spacecraft-colors-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A blind, pre-registered technosignature search of all 60,518 ESA Gaia DR3
+  Solar System Object reflectance spectra (53,344 quality-eligible) for optical
+  signatures of spacecraft surface materials (Kapton/MLI, photovoltaic solar
+  cells, TiO2/ZnO white thermal paints, spacecraft aluminum, and composite
+  buses) against the 24-class Bus-DeMeo asteroid taxonomy. Validated against
+  8,100 synthetic pre-unblinding controls and 60,518 wavelength-scrambled real
+  Gaia nulls, and audited to VERDICT: ACCEPT (R2) by an independent blind
+  CLEAN_ROOM referee. Zero verified spacecraft-material technosignatures are
+  found; two raw aluminum-template survivors are strictly below the 13
+  empirical scrambled real Gaia nulls and are physically refuted as km-scale
+  hydrated Ch/Cgh main-belt asteroids. Real-catalog-weighted 95% CL upper
+  limits (N_draws = 2,500 real Gaia DR3 error/flag/transit vectors per
+  template) reach < 6.6e-5 (Au MLI foil), < 6.8e-5 (VDA Kapton), < 9.3e-5
+  (aluminized MLI), < 7.9e-5 to 1.1e-4 (solar cells), and < 4.3e-4 to 4.8e-4
+  (TiO2/ZnO white thermal paint), while bare stainless steel and titanium
+  remain optically degenerate with X-complex asteroids. Directed by Ricardo
+  Pinho; analysis, code, and independent blind CLEAN_ROOM refereeing performed
+  with AI assistance; all numbers reproduced bit-for-bit from public catalogs.
+  Not externally peer-reviewed.
+keywords:
+  - SETI
+  - technosignatures
+  - Gaia DR3
+  - Solar System Objects
+  - asteroids
+  - reflectance spectroscopy
+  - spacecraft materials
+  - open science

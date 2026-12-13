@@ -1,0 +1,638 @@
+PDS_VERSION_ID                     = PDS3                                     
+                                                                              
+RECORD_TYPE                        = "FIXED_LENGTH"                           
+RECORD_BYTES                       = 295                                      
+FILE_RECORDS                       = 41                                       
+                                                                              
+^TABLE                             = "meanspectra.tab"                        
+                                                                              
+DATA_SET_ID                        = "EAR-A-VARGBDET-5-BUSDEMEOTAX-V1.0"      
+PRODUCT_NAME                       = "DEMEO MEAN SPECTRA"                     
+PRODUCT_ID                         = "MEANSPECTRA_TAB"                        
+INSTRUMENT_HOST_ID                 = "VARGBTEL"                               
+INSTRUMENT_HOST_NAME               = "VARIOUS GROUND-BASED TELESCOPES"        
+INSTRUMENT_ID                      = "VARGBDET"                               
+INSTRUMENT_NAME                    = "VARIOUS GROUND-BASED DETECTORS"         
+TARGET_NAME                        = "ASTEROID"                               
+TARGET_TYPE                        = "ASTEROID"                               
+START_TIME                         = 1991-10-25                               
+STOP_TIME                          = 2008-05-10                               
+PRODUCT_CREATION_TIME              = 2009-06-22  /* File uploaded to OLAF */  
+                                                                              
+OBJECT                             = TABLE                                    
+ ROWS                              = 41                                       
+ ROW_BYTES                         = 295                                      
+ INTERCHANGE_FORMAT                = "ASCII"                                  
+ COLUMNS                           = 49                                       
+ DESCRIPTION                       = "Mean spectra for the objects classified 
+        in each of the classes of the DeMeo asteroid taxonomy, normalized at  
+        0.55 microns.  Note that objects with a classification followed by    
+        ':', indicating low quality or questionable data, were not included in
+        the mean spectrum for that class."                                    
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 1                                        
+  NAME                             = "WAVELENGTH"                             
+  DESCRIPTION                      = "Central wavelength of the rebinned      
+        spectral channel"                                                     
+  UNIT                             = "MICRON"                                 
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 1                                        
+  BYTES                            = 4                                        
+  FORMAT                           = "F4.2"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 2                                        
+  NAME                             = "A_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the A class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 6                                        
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 3                                        
+  NAME                             = "A_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the A    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 12                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 4                                        
+  NAME                             = "B_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the B class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 18                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 5                                        
+  NAME                             = "B_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the B    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 24                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 6                                        
+  NAME                             = "C_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the C class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 30                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 7                                        
+  NAME                             = "C_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the C    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 36                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 8                                        
+  NAME                             = "CB_MEAN"                                
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Cb class of the Bus-DeMeo     
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 42                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 9                                        
+  NAME                             = "CB_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Cb   
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 48                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 10                                       
+  NAME                             = "CG_VAL"                                 
+  DESCRIPTION                      = "The value at the given wavelength of the
+        object classified in the Cg class of the Bus-DeMeo taxonomy,          
+        normalized to 0.55 microns.  (No standard deviation is given for the  
+        Cg, O, and R classes since only one object was classified in each of  
+        these classes.)"                                                      
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 54                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 11                                       
+  NAME                             = "CG_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Cg   
+        class of the Bus-DeMeo taxonomy.  Note that there is only one object  
+        classified as Cg, so the standard deviation for this class is null."  
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 60                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+  MISSING_CONSTANT                 = -.999                                    
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 12                                       
+  NAME                             = "CGH_MEAN"                               
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Cgh class of the Bus-DeMeo    
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 66                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 13                                       
+  NAME                             = "CGH_STDDEV"                             
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Cgh  
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 72                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 14                                       
+  NAME                             = "CH_MEAN"                                
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Ch class of the Bus-DeMeo     
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 78                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 15                                       
+  NAME                             = "CH_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Ch   
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 84                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 16                                       
+  NAME                             = "D_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the D class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 90                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 17                                       
+  NAME                             = "D_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the D    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 96                                       
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 18                                       
+  NAME                             = "K_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the K class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 102                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 19                                       
+  NAME                             = "K_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the K    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 108                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 20                                       
+  NAME                             = "L_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the L class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 114                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 21                                       
+  NAME                             = "L_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the L    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 120                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 22                                       
+  NAME                             = "O_VAL"                                  
+  DESCRIPTION                      = "The value at the given wavelength of the
+        object classified in the O class of the Bus-DeMeo taxonomy, normalized
+        to 0.55 microns.  (No standard deviation is given for the Cg, O, and R
+        classes since only one object was classified in each of these         
+        classes.)"                                                            
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 126                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 23                                       
+  NAME                             = "O_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the O    
+        class of the Bus-DeMeo taxonomy.  Note that there is only one object  
+        classified as O, so the standard deviation for this class is null."   
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 132                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+  MISSING_CONSTANT                 = -.999                                    
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 24                                       
+  NAME                             = "Q_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Q class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 138                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 25                                       
+  NAME                             = "Q_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Q    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 144                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 26                                       
+  NAME                             = "R_VAL"                                  
+  DESCRIPTION                      = "The value at the given wavelength of the
+        object classified in the R class of the Bus-DeMeo taxonomy, normalized
+        to 0.55 microns.  (No standard deviation is given for the Cg, O, and R
+        classes since only one object was classified in each of these         
+        classes.)"                                                            
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 150                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 27                                       
+  NAME                             = "R_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the R    
+        class of the Bus-DeMeo taxonomy.  Note that there is only one object  
+        classified as R, so the standard deviation for this class is null."   
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 156                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+  MISSING_CONSTANT                 = -.999                                    
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 28                                       
+  NAME                             = "S_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the S class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 162                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 29                                       
+  NAME                             = "S_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the S    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 168                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 30                                       
+  NAME                             = "SA_MEAN"                                
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Sa class of the Bus-DeMeo     
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 174                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 31                                       
+  NAME                             = "SA_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Sa   
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 180                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 32                                       
+  NAME                             = "SQ_MEAN"                                
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Sq class of the Bus-DeMeo     
+        taxonomy, normalized to 0.55 microns.  Note that objects with         
+        classification Sq: are not included in the mean because of low quality
+        or questionable data."                                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 186                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 33                                       
+  NAME                             = "SQ_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Sq   
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 192                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 34                                       
+  NAME                             = "SR_MEAN"                                
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Sr class of the Bus-DeMeo     
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 198                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 35                                       
+  NAME                             = "SR_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Sr   
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 204                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 36                                       
+  NAME                             = "SV_MEAN"                                
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Sv class of the Bus-DeMeo     
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 210                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 37                                       
+  NAME                             = "SV_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Sv   
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 216                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 38                                       
+  NAME                             = "T_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the T class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 222                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 39                                       
+  NAME                             = "T_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the T    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 228                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 40                                       
+  NAME                             = "V_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the V class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 234                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 41                                       
+  NAME                             = "V_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the V    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 240                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 42                                       
+  NAME                             = "X_MEAN"                                 
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the X class of the Bus-DeMeo      
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 246                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 43                                       
+  NAME                             = "X_STDDEV"                               
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the X    
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 252                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 44                                       
+  NAME                             = "XC_MEAN"                                
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Xc class of the Bus-DeMeo     
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 258                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 45                                       
+  NAME                             = "XC_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Xc   
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 264                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 46                                       
+  NAME                             = "XE_MEAN"                                
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Xe class of the Bus-DeMeo     
+        taxonomy, normalized to 0.55 microns."                                
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 270                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 47                                       
+  NAME                             = "XE_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Xe   
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 276                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 48                                       
+  NAME                             = "XK_MEAN"                                
+  DESCRIPTION                      = "Mean of the reflectance at the given    
+        wavelength of objects classified in the Xk class of the Bus-DeMeo     
+        taxonomy, normalized to 0.55 microns.  Note that objects with         
+        classification Xk: are not included in the mean due to low quality or 
+        questionable data."                                                   
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 282                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+ OBJECT                            = COLUMN                                   
+  COLUMN_NUMBER                    = 49                                       
+  NAME                             = "XK_STDDEV"                              
+  DESCRIPTION                      = "Standard deviation of the normalized    
+        reflectance at the given wavelength of objects classified in the Xk   
+        class of the Bus-DeMeo taxonomy."                                     
+  DATA_TYPE                        = "ASCII_REAL"                             
+  START_BYTE                       = 288                                      
+  BYTES                            = 5                                        
+  FORMAT                           = "F5.3"                                   
+ END_OBJECT                        = COLUMN                                   
+                                                                              
+END_OBJECT                         = TABLE                                    
+END                                                                           

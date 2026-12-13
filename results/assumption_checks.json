@@ -1,0 +1,41 @@
+{
+  "A1_extreme_AVD_mimicry_of_Kapton": {
+    "n": 900,
+    "pass_a": 0,
+    "pass_b": 1,
+    "pass_joint": 0,
+    "max_delta_chi2_full": 160.02,
+    "max_delta_chi2_tilted": -60.21,
+    "vetoed_by_phase_tilt": 0
+  },
+  "A2_blue_BC_mimicry_of_solar_Al_MLI": {
+    "n": 900,
+    "pass_a": 0,
+    "pass_b": 0,
+    "pass_joint": 0,
+    "best_sc_among_pass_joint": [],
+    "counterexample_blue_slope_betas_passing_joint": []
+  },
+  "A3_gaia_red_edge_gt900nm_scatter": {
+    "n": 1000,
+    "pass_a": 2,
+    "pass_b": 232,
+    "pass_joint": 0,
+    "vetoed_by_edge_only": 1,
+    "vetoed_by_single_band": 0
+  },
+  "A4_bare_metal_X_type_degeneracy": {
+    "SS_301_best_nat": "Xc",
+    "SS_301_delta_chi2_at_SNR100": 2.05,
+    "SS_301_pass_joint": false,
+    "Ti_best_nat": "Cg",
+    "Ti_delta_chi2_at_SNR100": 15.23,
+    "Ti_pass_joint": false
+  },
+  "A5_natural_UV_dropoff_counterexample": {
+    "r374_values_passing_white_paint_gate": [
+      0.3,
+      0.25
+    ]
+  }
+}
