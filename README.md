@@ -1,5 +1,7 @@
 # Blind Search for Spacecraft-Material Reflectance Signatures in 60,518 Gaia DR3 Solar System Objects
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163258.svg)](https://doi.org/10.5281/zenodo.25163258)
+
 A blind, pre-registered technosignature search of all **60,518** ESA Gaia DR3 Solar System Object reflectance spectra (`gaiadr3.sso_reflectance_spectrum`, DOI `10.17876/gaia/dr.3/70`, Galluccio et al. 2023) for optical reflectance signatures of canonical artificial spacecraft surface materials (Kapton/MLI thermal blankets, photovoltaic solar cells, TiO2/ZnO white thermal control paints, spacecraft aluminum, and composite buses) against the 24-class Bus-DeMeo (2009) natural asteroid taxonomy.
 
 ---
@@ -125,6 +127,10 @@ GAIA_SSO_DIR=raw_gaia_dr3 python3 -m src.real_catalog_completeness
 ---
 
 ## Citation
+
+If you use this code, templates, or analysis, please cite:
+
+- Pinho, R. (2026). *Blind Search for Spacecraft-Material Reflectance Signatures in 60,518 Gaia DR3 Solar System Objects* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25163258 (Concept DOI: https://doi.org/10.5281/zenodo.25163257)
 
 See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
